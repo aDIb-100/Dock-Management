@@ -1,0 +1,4 @@
+Trip ended: 2026-11-25 22:38
+  - Pickup | 7890 | kkk | 3500.0 kg | 350 Tk
+  Vehicles: 1 | Load: 3500.0 kg | Total toll: 350 Tk
+------------------------------------------
